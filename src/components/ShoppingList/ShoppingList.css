@@ -1,0 +1,59 @@
+.shopping-list {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  padding: 30px;
+}
+.shopping-text {
+  font-size: 2rem;
+  color: #1e293b;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+.item {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  padding: 15px;
+  width: 270px;
+  margin: 15px auto;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+.item strong {
+  display: block;
+  color: #334155;
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.item span {
+  color: #475569;
+  font-weight: 500;
+}
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+button:hover {
+  background-color: #1d4ed8;
+  transform: scale(1.05);
+}
+p {
+  color: #64748b;
+  font-style: italic;
+}
